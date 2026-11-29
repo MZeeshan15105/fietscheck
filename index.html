@@ -2961,6 +2961,22 @@ main .ticket .btn:not(.primary){border-color:var(--line);color:var(--ink);backgr
   background:linear-gradient(180deg,color-mix(in srgb,var(--paper) 0%,transparent) 0%,color-mix(in srgb,var(--paper) 70%,transparent) 30%,color-mix(in srgb,var(--paper) 90%,transparent) 58%,var(--paper) 100%);
   -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 24%);mask-image:linear-gradient(180deg,transparent 0,#000 24%)}
 .onb-s.st::after{height:56%;background:radial-gradient(62% 36% at 0% 96%,rgba(255,107,44,.34),transparent 72%),radial-gradient(44% 26% at 104% 62%,rgba(255,107,44,.22),transparent 72%)}
+
+/* Start screens v5: photo screens always use the dark, cinematic treatment (like the welcome screen) */
+.onb:not(.at0){background:#0B0E12;color:#F4F6F8}
+.onb-s.st{color:#F4F6F8}
+.onb-s.st .ph img{object-position:50% 25%}
+.onb-s.st::before{height:58%;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+  background:linear-gradient(180deg,rgba(11,14,18,0) 0%,rgba(11,14,18,.55) 28%,rgba(11,14,18,.88) 55%,#0B0E12 78%);
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 26%);mask-image:linear-gradient(180deg,transparent 0,#000 26%)}
+.onb-s.st::after{height:50%;background:radial-gradient(70% 40% at 0% 100%,rgba(255,107,44,.26),transparent 70%);-webkit-mask-image:none;mask-image:none}
+.onb-s.st p{color:rgba(244,246,248,.72)}
+.onb:not(.at0) .onb-next{background:#F4F6F8;color:#0B0E12}
+.onb:not(.at0) .onb-dots i{background:rgba(255,255,255,.25)}.onb:not(.at0) .onb-dots i.on{background:#fff}
+.onb-s.st::before{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;-webkit-mask-image:none!important;mask-image:none!important;height:62%;
+  background:linear-gradient(180deg,rgba(11,14,18,0) 0%,rgba(11,14,18,.35) 22%,rgba(11,14,18,.8) 48%,#0B0E12 72%)}
+.onb-s.st .ph img[src$="step1.webp"]{object-position:62% 25%}
+.onb-s.st .ph img[src$="step3.webp"]{object-position:42% 25%}
 </style>
 <style id="fc360">
 #b360{position:absolute;z-index:3;display:none}
