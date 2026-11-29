@@ -2995,6 +2995,13 @@ header.top .iconbtn:focus-visible{outline:2px solid var(--signal);outline-offset
 .onb .wbrand{font-weight:780;font-stretch:104%;letter-spacing:-.025em}
 .onb .wbrand .bmark{width:40px;height:24px;color:#fff}
 .brand .wm b{color:#E8590C}:root[data-theme="dark"] .brand .wm b{color:#FF7A3D}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .wm b{color:#FF7A3D}}
+
+/* After the opening moment the lights settle: steady on, no more flicker (wheels and tap-dot pulses keep going) */
+.lights-settled #bike .rl,.lights-settled #bike .rglow,.lights-settled #bike .fb,.lights-settled #bikeFx .beam,.lights-settled #bikeFx .tail,.lights-settled #bikeFxE .beam,.lights-settled #bikeFxE .tail{animation:none!important;transition:opacity .9s ease}
+.lights-settled #bike .rl,.lights-settled #bike .rglow{opacity:.85}
+.lights-settled #bike .fb{opacity:.85}
+.lights-settled #bikeFx .beam,.lights-settled #bikeFxE .beam{opacity:.8}
+.lights-settled #bikeFx .tail,.lights-settled #bikeFxE .tail{opacity:.75}
 </style>
 <style id="fc360">
 #b360{position:absolute;z-index:3;display:none}
@@ -3028,4 +3035,8 @@ seg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return
   setView(b.dataset.v)});
 if(tseg)tseg.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.t==='city')setView('photo')});
 </script>
+<script>(function(){var r=document.documentElement,t,ov=document.getElementById('intro');
+function settle(){r.classList.remove('lights-settled');clearTimeout(t);t=setTimeout(function(){r.classList.add('lights-settled')},6000)}
+settle();if(ov)new MutationObserver(function(){if(ov.hidden)settle()}).observe(ov,{attributes:true,attributeFilter:['hidden']});
+document.addEventListener('visibilitychange',function(){if(!document.hidden)settle()})})();</script>
 </body></html>
