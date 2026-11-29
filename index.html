@@ -587,9 +587,9 @@ body.lean .webfoot>*:not(.wf-legal){display:none}
 <div id="onb" class="onb" hidden role="dialog" aria-modal="true" aria-label="Welcome to FietsCheck">
   <div class="onb-track" id="onbTrack">
     <section class="onb-s welcome"><img class="wbg" src="img/onb/welcome.webp" alt="" decoding="async"><div class="wbrand"><img src="icons/icon-192.png" alt="" width="36" height="36"><span>Fiets<b>Check</b></span></div><div class="wtx"><h1>Know what&rsquo;s wrong before you pay.</h1><p>A quick bike check for Groningen cyclists. No jargon, no surprise bills.</p></div></section>
-    <section class="onb-s st"><div class="ph"><img src="img/onb/step1.webp" alt="A cyclist checking her phone next to her bike" decoding="async"></div><div class="tx"><div class="step">1 of 3</div><h2>Tap the part that feels off</h2><p>Point at the brakes, chain, tyres or gears. No bike words needed.</p></div></section>
-    <section class="onb-s st st2"><div class="ph"><img src="img/onb/step2.webp" alt="A phone showing a FietsCheck result, with a safety sign and a price tag" decoding="async"></div><div class="tx"><div class="step">2 of 3</div><h2>Get the likely fault, safety and price</h2><p>See if it is safe to ride and what a fair repair costs.</p></div></section>
-    <section class="onb-s st"><div class="ph"><img src="img/onb/step3.webp" alt="A cyclist talking with a mechanic in a bike shop" decoding="async"></div><div class="tx"><div class="step">3 of 3</div><h2>Walk in knowing what to say</h2><p>Find a shop nearby and use our mechanic note, so you pay for the right fix.</p></div></section>
+    <section class="onb-s st"><div class="ph"><img src="img/onb/step1.webp" alt="A cyclist checking her phone next to her bike" decoding="async"></div><div class="tx"><h2>Tap the part that feels off</h2><p>Point at the brakes, chain, tyres or gears. No bike words needed.</p></div></section>
+    <section class="onb-s st"><div class="ph"><img src="img/onb/step2.webp" alt="A hand holding a phone that shows a FietsCheck result" decoding="async"></div><div class="tx"><h2>Get the likely fault, safety and price</h2><p>See if it is safe to ride and what a fair repair costs.</p></div></section>
+    <section class="onb-s st"><div class="ph"><img src="img/onb/step3.webp" alt="A cyclist talking with a mechanic in a bike shop" decoding="async"></div><div class="tx"><h2>Walk in knowing what to say</h2><p>Find a shop nearby and use our mechanic note, so you pay for the right fix.</p></div></section>
   
   </div>
   <div class="onb-foot"><button class="onb-skip" id="onbSkip" type="button">Skip</button><div class="onb-dots" id="onbDots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div><button class="onb-next" id="onbNext" type="button">Start</button></div>
@@ -2922,6 +2922,21 @@ main .ticket .btn:not(.primary){border-color:var(--line);color:var(--ink);backgr
 .onb::before{display:none}
 @media (prefers-reduced-motion:reduce){.onb .wbg{animation:none}}
 .onb-skip{background:rgba(11,14,18,.42);color:#fff!important;border-radius:99px;padding:8px 14px;min-height:36px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+
+/* Start screens v3: calmer type, neutral buttons, no duplicate step counters */
+.onb .wtx h1{font-weight:700;letter-spacing:-.028em;line-height:1.04}
+.onb-s.st h2{font-weight:700;letter-spacing:-.024em;line-height:1.1;margin-top:0}
+.onb-s.st .tx{padding-top:28px}
+.onb-s.welcome::after{background:linear-gradient(180deg,rgba(11,14,18,.5) 0%,rgba(11,14,18,0) 20%,rgba(11,14,18,0) 34%,rgba(11,14,18,.7) 52%,#0B0E12 70%)}
+.onb .wbg{filter:saturate(.9) contrast(1.05)}
+.onb-next{background:var(--ink);color:var(--paper);font:600 17px/1 var(--f-body);letter-spacing:-.01em;min-height:56px;border-radius:14px}
+.onb.at0 .onb-next{background:#F4F6F8;color:#0B0E12}
+.onb-next:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.onb.at0 .onb-dots{visibility:hidden}
+.onb-dots i:first-child{display:none}
+.onb-dots i{width:6px;height:6px}.onb-dots i.on{width:22px;background:var(--ink)}
+.onb.at0 .onb-dots i.on{background:#fff}
+.onb .wtx h1,.onb-s.st h2{font-stretch:110%;letter-spacing:-.03em}.onb .wbrand{font-stretch:112%}
 </style>
 <style id="fc360">
 #b360{position:absolute;z-index:3;display:none}
