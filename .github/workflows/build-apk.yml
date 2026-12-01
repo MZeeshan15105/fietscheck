@@ -28,27 +28,17 @@ jobs:
       # android/ folder without touching our own files.
       - name: Generate platform files
         run: |
-          flutter create --org io.github.mzeeshan15105 --project-name fietscheck --platforms android,web .
+          flutter create --org io.github.mzeeshan15105 --project-name fietscheck --platforms android .
           rm -f test/widget_test.dart
           sed -i 's/android:label="fietscheck"/android:label="FietsCheck"/' android/app/src/main/AndroidManifest.xml
+          # the release app needs internet to load the live site
+          sed -i 's#<application#<uses-permission android:name="android.permission.INTERNET"/>\n    <application#' android/app/src/main/AndroidManifest.xml
+          grep -n "INTERNET" android/app/src/main/AndroidManifest.xml
 
       - run: flutter pub get
+      - name: App icon
+        run: dart run flutter_launcher_icons
       - run: flutter analyze --no-fatal-infos --no-fatal-warnings
-
-      - name: Build web preview
-        run: |
-          flutter create --platforms web .
-          flutter build web --release --no-web-resources-cdn --base-href /
-          rm -f build/web/.last_build_id
-
-      - name: Push web preview to flutter-web branch
-        run: |
-          cd build/web
-          git init -q -b flutter-web
-          git config user.name "github-actions"
-          git config user.email "github-actions@users.noreply.github.com"
-          git add -A && git commit -qm "Web preview of ${{ github.sha }}"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" flutter-web
 
       - name: Build APK
         run: flutter build apk --release
@@ -69,5 +59,5 @@ jobs:
           gh release delete flutter-latest --yes --cleanup-tag || true
           gh release create flutter-latest FietsCheck-flutter.apk \
             --target "${{ github.sha }}" --prerelease \
-            --title "FietsCheck Flutter (test build)" \
-            --notes "Automatic build from the flutter branch. Separate from the live web app."
+            --title "FietsCheck for Android" \
+            --notes "Opens the live FietsCheck app, so website updates appear automatically. If an older version is installed, uninstall it first."
