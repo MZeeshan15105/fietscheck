@@ -556,17 +556,21 @@ body.lean .webfoot>*:not(.wf-legal){display:none}
 </svg>
 
 <div id="intro" class="intro" hidden role="dialog" aria-label="FietsCheck. Tap to skip.">
-  <svg viewBox="-8 -4 136 88" aria-hidden="true">
-    <g id="iBike">
-      <g id="iW1" style="transform-origin:24px 54px"><g id="iW1w" style="transform-origin:24px 54px"><circle cx="24" cy="54" r="19" fill="none" stroke="#F2F5F8" stroke-width="7"/></g><circle cx="24" cy="36" r="3.600" fill="#FF6B2C"/></g>
-      <g id="iW2" style="transform-origin:96px 54px"><g id="iW2w" style="transform-origin:96px 54px"><circle cx="96" cy="54" r="19" fill="none" stroke="#F2F5F8" stroke-width="7"/></g><circle cx="96" cy="36" r="3.600" fill="#FF6B2C"/></g>
-      <g class="iLed" style="transform-origin:24px 54px"><circle class="ld" cx="43.0" cy="54.0" r="1.7"/><circle class="ld" cx="40.5" cy="63.5" r="1.7"/><circle class="ld" cx="33.5" cy="70.5" r="1.7"/><circle class="ld" cx="24.0" cy="73.0" r="1.7"/><circle class="ld" cx="14.5" cy="70.5" r="1.7"/><circle class="ld" cx="7.5" cy="63.5" r="1.7"/><circle class="ld" cx="5.0" cy="54.0" r="1.7"/><circle class="ld" cx="7.5" cy="44.5" r="1.7"/><circle class="ld" cx="14.5" cy="37.5" r="1.7"/><circle class="ld" cx="24.0" cy="35.0" r="1.7"/><circle class="ld" cx="33.5" cy="37.5" r="1.7"/><circle class="ld" cx="40.5" cy="44.5" r="1.7"/></g><g class="iLed" style="transform-origin:96px 54px"><circle class="ld" cx="115.0" cy="54.0" r="1.7"/><circle class="ld" cx="112.5" cy="63.5" r="1.7"/><circle class="ld" cx="105.5" cy="70.5" r="1.7"/><circle class="ld" cx="96.0" cy="73.0" r="1.7"/><circle class="ld" cx="86.5" cy="70.5" r="1.7"/><circle class="ld" cx="79.5" cy="63.5" r="1.7"/><circle class="ld" cx="77.0" cy="54.0" r="1.7"/><circle class="ld" cx="79.5" cy="44.5" r="1.7"/><circle class="ld" cx="86.5" cy="37.5" r="1.7"/><circle class="ld" cx="96.0" cy="35.0" r="1.7"/><circle class="ld" cx="105.5" cy="37.5" r="1.7"/><circle class="ld" cx="112.5" cy="44.5" r="1.7"/></g><path id="iFrame" d="M24 54 L52 68 L90 20" fill="none" stroke="#FF6B2C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"/>
-      <path id="iBar" d="M82 17 L98 13" fill="none" stroke="#FF6B2C" stroke-width="7" stroke-linecap="round" style="transform-origin:90px 15px"/>
-      <defs><linearGradient id="iBeamG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD66B" stop-opacity=".75"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></linearGradient></defs>
-      <path id="iBeam" d="M103 10 L132 -4 L132 26 Z" fill="url(#iBeamG)" opacity="0"/>
-      <circle id="iLamp" cx="102" cy="11.500" r="4.200" fill="#FFD66B" opacity="0"/>
-      <rect id="iTail" x="3" y="43" width="5" height="9" rx="2" fill="#FF3B55" opacity="0"/>
-    </g>
+  <div class="ibg" id="iBg"></div>
+  <svg id="iSvg" viewBox="2 8 118 68" aria-hidden="true">
+    <defs>
+      <filter id="iMblur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="0.9"/></filter>
+      <filter id="iSoft" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="2.6"/></filter>
+      <linearGradient id="iBeamG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFE08A" stop-opacity=".55"/><stop offset=".45" stop-color="#FFE08A" stop-opacity=".18"/><stop offset="1" stop-color="#FFE08A" stop-opacity="0"/></linearGradient>
+      <radialGradient id="iGlowG"><stop offset="0" stop-color="#FFD66B" stop-opacity=".32"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+    </defs>
+    <ellipse id="iGlow" cx="150" cy="75" rx="42" ry="4" fill="url(#iGlowG)" opacity="0"/>
+    <path id="iBeam" d="M104 11 L175 -6 Q182 14 175 34 Z" fill="url(#iBeamG)" filter="url(#iSoft)" opacity="0"/>
+    <g id="iW1" style="transform-origin:24px 54px"><circle class="iwh" cx="24" cy="54" r="18"/><g class="ispk"><line x1="40.0" y1="54.0" x2="8.0" y2="54.0"/><line x1="38.8" y1="60.1" x2="9.2" y2="47.9"/><line x1="35.3" y1="65.3" x2="12.7" y2="42.7"/><line x1="30.1" y1="68.8" x2="17.9" y2="39.2"/><line x1="24.0" y1="70.0" x2="24.0" y2="38.0"/><line x1="17.9" y1="68.8" x2="30.1" y2="39.2"/><line x1="12.7" y1="65.3" x2="35.3" y2="42.7"/><line x1="9.2" y1="60.1" x2="38.8" y2="47.9"/></g></g>
+    <g id="iW2" style="transform-origin:96px 54px"><circle class="iwh" cx="96" cy="54" r="18"/><g class="ispk"><line x1="112.0" y1="54.0" x2="80.0" y2="54.0"/><line x1="110.8" y1="60.1" x2="81.2" y2="47.9"/><line x1="107.3" y1="65.3" x2="84.7" y2="42.7"/><line x1="102.1" y1="68.8" x2="89.9" y2="39.2"/><line x1="96.0" y1="70.0" x2="96.0" y2="38.0"/><line x1="89.9" y1="68.8" x2="102.1" y2="39.2"/><line x1="84.7" y1="65.3" x2="107.3" y2="42.7"/><line x1="81.2" y1="60.1" x2="110.8" y2="47.9"/></g></g>
+    <path id="iFrame" d="M24 54 L52 68 L90 20" fill="none" stroke="#FF6B2C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"/>
+    <path id="iBar" d="M82 17 L98 13" fill="none" stroke="#FF6B2C" stroke-width="7" stroke-linecap="round" style="transform-origin:90px 15px"/>
+    <circle id="iLamp" cx="104" cy="11" r="4" fill="#FFC94A"/>
   </svg>
   <div class="iwm" id="iWm" aria-hidden="true"></div>
   <div class="itag" id="iTag">Know the likely fault before you pay.</div>
@@ -702,7 +706,7 @@ body.lean .webfoot>*:not(.wf-legal){display:none}
     <div class="card rt-card" id="aboutCard"><img class="tobj tobj-bell" src="img/tiles/bell.webp" alt=""><div class="eyebrow">About</div><h2 class="as-h3" style="margin-top:6px">Built for Groningen cyclists</h2><p>FietsCheck was born in Groningen, the city of bikes. It helps riders understand a bike problem before they walk into a shop. It gives guidance, not a mechanic's inspection.</p><p style="margin-top:8px">Built by Zeeshan, a student who rides in Groningen every day. Every price and policy links to its source, and we earn nothing from the shops or brands we mention. Found a mistake? <a class="tap44" href="https://github.com/MZeeshan15105/fietscheck/issues" target="_blank" rel="noopener">Tell us</a>.</p><p style="margin-top:10px"><button class="btn" id="soundBtn" type="button" aria-pressed="true">Start-up bell: on</button></p><div class="wf-links"><a class="btn" href="#" id="installBtn" hidden>Install the app</a></div></div>
     <div class="card rt-card" id="surveyCard"><img class="tobj tobj-survey" src="img/tiles/survey.webp" alt=""><div class="eyebrow">Help us improve</div><h3 style="margin-top:6px">Two minutes, big help</h3><p>Tell us how you ride and what you need. The survey is anonymous: 19 quick taps, about 2 minutes. No names, no emails.</p><div class="wf-links"><a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSefJd3zElslCvjRGRSAAn3g475yY-fl12nbJTRrJxc3Ce68pg/viewform" target="_blank" rel="noopener">Take the survey</a></div></div>
   </div>
-  <div class="wf-legal"><span>© 2026 FietsCheck · Version 1.28 beta</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · Guidance, not a mechanic's inspection.</span></div>
+  <div class="wf-legal"><span>© 2026 FietsCheck · Version 1.29 beta</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · Guidance, not a mechanic's inspection.</span></div>
 </footer>
 <script>document.addEventListener('click',function(e){var b=e.target.closest('#goPrices');if(!b)return;var t=document.querySelector('.tab[data-tab="prices"]');if(t){t.click();window.scrollTo({top:0,behavior:'smooth'})}});</script>
 
@@ -1058,70 +1062,62 @@ function bellTap(){if(!bellOn())return;try{BELL.ctx=BELL.ctx||new (window.AudioC
 document.addEventListener('pointerdown',()=>{try{BELL.ctx=BELL.ctx||new (window.AudioContext||window.webkitAudioContext)();BELL.ctx.resume().catch(()=>{})}catch(e){}},true);
 function playIntro(full,quick){
   const ov=$('intro');ov.hidden=false;
-  const wm=$('iWm');
-  wm.innerHTML='Fiets'.split('').map(c=>'<span>'+c+'</span>').join('')+'Check'.split('').map(c=>'<span class="c">'+c+'</span>').join('');
+  const R=document.documentElement,th=R.getAttribute('data-theme');
+  const night=th==='dark'||(!th&&matchMedia('(prefers-color-scheme: dark)').matches);
+  ov.classList.toggle('day',!night);ov.classList.remove('spinning','stopped');
+  const wm=$('iWm');wm.innerHTML='<span class="a">Fiets</span><span class="c">Check</span>';
+  const isvg=$('iSvg'),bg=$('iBg'),lamp=$('iLamp'),frame=$('iFrame'),bar=$('iBar');
   const reduce=REDUCE();let done=false;const anims=[];let timer=null;
+  const A=(el,kf,o)=>{const a=el.animate(kf,Object.assign({fill:'both'},o));anims.push(a);return a};
+  function cleanup(){ov.hidden=true;[isvg,bg,ov,wm,$('iTag'),ov.querySelector('.iskip')].concat([...ov.querySelectorAll('svg *,.iwm span')]).forEach(e=>e.getAnimations().forEach(x=>{try{x.cancel()}catch(_){}}));
+    isvg.style.transform='';const bw=$('iBell');if(bw)bw.remove();const hl=document.querySelector('header .brand .bmark');if(hl)hl.style.visibility=''}
   function close(){
     if(done)return;done=true;clearTimeout(timer);
     anims.forEach(a=>{try{a.finish()}catch(e){}});
-    const logo=document.querySelector('.brand img'),onb=$('onb'),isvg=ov.querySelector('svg');
-    const dock=full&&!reduce&&logo&&(!onb||onb.hidden)&&isvg;
-    if(dock){
-      const a=isvg.getBoundingClientRect(),b=logo.getBoundingClientRect();
-      const sc=b.width/(a.width*.62),dx=(b.left+b.width/2)-(a.left+a.width/2),dy=(b.top+b.height/2)-(a.top+a.height/2);
-      isvg.animate([{transform:'none',opacity:1},{transform:'translate('+dx+'px,'+dy+'px) scale('+sc+')',opacity:.0}],{duration:620,easing:'cubic-bezier(.6,0,.2,1)',fill:'forwards'});
-      ov.querySelectorAll('.iwm,#iTag,.iskip').forEach(e=>e.animate([{opacity:getComputedStyle(e).opacity},{opacity:0,transform:'translateY(-8px)'}],{duration:260,fill:'forwards'}));
-      logo.animate([{transform:'scale(.6)',opacity:0},{transform:'scale(1.15)',opacity:1,offset:.7},{transform:'scale(1)',opacity:1}],{duration:420,delay:430,easing:'ease-out',fill:'backwards'});
-    }
-    const f=ov.animate(dock?[{clipPath:'circle(150% at 50% 50%)'},{clipPath:'circle(0% at 50% 50%)'}]:[{opacity:1},{opacity:0}],{duration:reduce?150:(dock?620:280),delay:dock?80:0,easing:dock?'cubic-bezier(.6,0,.2,1)':'ease-out',fill:'forwards'});
-    f.onfinish=()=>{ov.hidden=true;try{f.cancel()}catch(e){}ov.querySelectorAll('svg,.iwm,#iTag,.iskip').forEach(e=>e.getAnimations().forEach(x=>{try{x.cancel()}catch(_){}}));const fx=$('iFx');if(fx)fx.remove();const bw=$('iBell');if(bw)bw.remove()};
+    ov.classList.remove('spinning');ov.classList.add('stopped');
+    const logo=document.querySelector('header .brand .bmark'),onb=$('onb');
+    const dock=full&&!reduce&&logo&&(!onb||onb.hidden)&&logo.getBoundingClientRect().width>0;
     ov.removeEventListener('pointerdown',early);document.removeEventListener('keydown',early);
+    if(!dock){const f=ov.animate([{opacity:1},{opacity:0}],{duration:reduce?150:280,easing:'ease-out',fill:'forwards'});f.onfinish=cleanup;return}
+    /* the bike mark flies into the header logo, the app appears around it */
+    const a=isvg.getBoundingClientRect(),b=logo.getBoundingClientRect(),sc=b.width/a.width;
+    ov.querySelectorAll('.iwm,#iTag,.iskip,#iBeam,#iGlow').forEach(e=>e.animate([{opacity:getComputedStyle(e).opacity},{opacity:0}],{duration:240,easing:'ease-in',fill:'forwards'}));
+    logo.style.visibility='hidden';
+    isvg.style.transformOrigin='0 0';
+    const fly=isvg.animate([{transform:'none'},{transform:'translate('+(b.left-a.left)+'px,'+(b.top-a.top)+'px) scale('+sc+')'}],{duration:620,delay:100,easing:'cubic-bezier(.65,0,.25,1)',fill:'forwards'});
+    bg.animate([{opacity:1},{opacity:0}],{duration:560,delay:160,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'});
+    fly.onfinish=()=>{logo.style.visibility='';const g=isvg.animate([{opacity:1},{opacity:0}],{duration:120,fill:'forwards'});g.onfinish=cleanup};
   }
   const t0=performance.now();let rung=false;
-  const shake=()=>{const bar=$('iBar');if(bar)bar.animate([{rotate:'0deg'},{rotate:'-10deg'},{rotate:'8deg'},{rotate:'-5deg'},{rotate:'0deg'}],{duration:480,composite:'add'});const bw=$('iBell');if(bw)bw.querySelectorAll('path').forEach((a,k)=>a.animate([{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)',offset:.35},{opacity:0,transform:'scale(1.25)'}],{duration:520,delay:k*70,easing:'ease-out'}))};
-  const early=()=>{if(!rung&&!reduce&&bellOn()){rung=true;bellTap();shake();const sk=ov.querySelector('.iskip');if(sk)sk.textContent='Tap again to skip';return}if(quick||rung||performance.now()-t0>1800)close()};
+  const shake=()=>{if(bar)bar.animate([{rotate:'0deg'},{rotate:'-10deg'},{rotate:'8deg'},{rotate:'-5deg'},{rotate:'0deg'}],{duration:480,composite:'add'});const bw=$('iBell');if(bw)bw.querySelectorAll('path').forEach((a,k)=>a.animate([{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)',offset:.35},{opacity:0,transform:'scale(1.25)'}],{duration:520,delay:k*70,easing:'ease-out'}))};
+  const early=()=>{if(!rung&&!reduce&&bellOn()){rung=true;bellTap();shake();const sk=ov.querySelector('.iskip');if(sk)sk.textContent='Tap again to skip';return}if(quick||rung||performance.now()-t0>1600)close()};
   ov.addEventListener('pointerdown',early);document.addEventListener('keydown',early);
-  if(!full||reduce){ov.querySelector('.iskip').style.opacity=0;ov.querySelectorAll('#iWm span').forEach(s=>{s.style.transform='none'});timer=setTimeout(close,reduce?2200:700);return}
-  const A=(el,kf,o)=>{const a=el.animate(kf,Object.assign({fill:'both'},o));anims.push(a);return a};
-  const slide=[{transform:'translateX(-150px)'},{transform:'translateX(0)'}];
-  A($('iBike'),slide,{duration:1000,easing:'cubic-bezier(.12,.75,.2,1)'});
-  A($('iBike'),[{opacity:0},{opacity:1}],{duration:200});
-  const roll=[{transform:'rotate(0deg)'},{transform:'rotate(450deg)'}];
-  A($('iW1'),roll,{duration:1000,easing:'cubic-bezier(.12,.75,.2,1)'});
-  A($('iW2'),roll,{duration:1000,easing:'cubic-bezier(.12,.75,.2,1)'});
-  const wob=[{transform:'scale(1.13,.87)'},{transform:'scale(.95,1.05)',offset:.35},{transform:'scale(1.03,.97)',offset:.65},{transform:'scale(1,1)'}];
-  A($('iW1w'),wob,{duration:1000,easing:'ease-out'});
-  A($('iW2w'),[{transform:'scale(.88,1.12)'},{transform:'scale(1.05,.95)',offset:.35},{transform:'scale(.98,1.02)',offset:.65},{transform:'scale(1,1)'}],{duration:1000,easing:'ease-out'});
-  A($('iFrame'),[{strokeDashoffset:1},{strokeDashoffset:1,offset:.001},{strokeDashoffset:0}],{duration:520,delay:850,easing:'cubic-bezier(.3,.8,.3,1)'});
-  A($('iBar'),[{opacity:0,transform:'scale(0)'},{opacity:1,transform:'scale(1.25)',offset:.6},{opacity:1,transform:'scale(1)'}],{duration:300,delay:1250});
-  ov.querySelectorAll('#iWm span').forEach((sp,i)=>{
-    A(sp,[{transform:'translateY(110%)',opacity:0},{transform:'none',opacity:1}],{duration:380,delay:1250+i*40,easing:'cubic-bezier(.2,.8,.2,1)'});
-  });
-  A($('iTag'),[{opacity:0},{opacity:1}],{duration:400,delay:2000});
-  /* LEDs: lamp flickers on, beam, tail light blinks, wheel LEDs chase */
-  A($('iLamp'),[{opacity:0},{opacity:1,offset:.2},{opacity:.25,offset:.4},{opacity:1,offset:.6},{opacity:.6,offset:.8},{opacity:1}],{duration:700,delay:1500});
-  A($('iBeam'),[{opacity:0},{opacity:.9,offset:.2},{opacity:.2,offset:.4},{opacity:.9,offset:.6},{opacity:.5,offset:.8},{opacity:.85}],{duration:700,delay:1500});
-  A($('iTail'),[{opacity:0},{opacity:1,offset:.5},{opacity:.25}],{duration:900,delay:1600,iterations:3,direction:'alternate'});
-  ov.querySelectorAll('.iLed').forEach(g=>{
-    A(g,[{transform:'rotate(0deg)'},{transform:'rotate(360deg)'}],{duration:1400,delay:1000,iterations:Infinity,easing:'linear'});
-    g.querySelectorAll('.ld').forEach((c,i)=>A(c,[{opacity:0},{opacity:1,offset:.5},{opacity:.15}],{duration:1400,delay:1000+i*(1400/12),iterations:Infinity,easing:'ease-in-out'}));
-  });
-  /* Speed streaks while the bike rolls in, dust when it stops */
-  const NSI='http://www.w3.org/2000/svg',isvg=ov.querySelector('svg');
-  const fx=document.createElementNS(NSI,'g');fx.setAttribute('id','iFx');isvg.insertBefore(fx,isvg.firstChild);
-  [[30,'.9'],[44,'.6'],[58,'.95'],[66,'.55'],[22,'.5'],[50,'.7']].forEach(([y,o],k)=>{const l=document.createElementNS(NSI,'line');l.setAttribute('x1',-46);l.setAttribute('x2',-6);l.setAttribute('y1',y);l.setAttribute('y2',y);l.setAttribute('stroke','#FF6B2C');l.setAttribute('stroke-opacity',o);l.setAttribute('stroke-width',k%2?1.2:2);l.setAttribute('stroke-linecap','round');fx.appendChild(l);
-    A(l,[{transform:'translateX(-60px)',opacity:0},{transform:'translateX(40px)',opacity:1,offset:.4},{transform:'translateX(90px)',opacity:0}],{duration:900,delay:k*60,easing:'cubic-bezier(.2,.7,.3,1)'})});
-  [[24,73],[96,73]].forEach(([x,y])=>{for(let k=0;k<5;k++){const c=document.createElementNS(NSI,'circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',1.4);c.setAttribute('fill','#9AA6B2');fx.appendChild(c);
-    const dx=(k-2)*5+(Math.random()*2-1),dy=-3-Math.random()*4;A(c,[{transform:'translate(0,0) scale(.6)',opacity:0},{transform:'translate(0,0) scale(1)',opacity:.8,offset:.1},{transform:'translate('+dx+'px,'+dy+'px) scale(2.2)',opacity:0}],{duration:650,delay:900,easing:'cubic-bezier(.2,.7,.3,1)'})}});
-  /* Bell ring: bar shakes, sound waves, sound */
+  /* bell sound waves (drawn on the same bike) */
+  const NSI='http://www.w3.org/2000/svg';
   const bw=document.createElementNS(NSI,'g');bw.setAttribute('id','iBell');isvg.appendChild(bw);
-  [0,1,2].forEach(k=>{const a=document.createElementNS(NSI,'path');const r=4.5+k*4.2;a.setAttribute('d','M'+(88+r*.15)+' '+(9-r)+' A'+r+' '+r+' 0 0 1 '+(88+r)+' '+(9+r*.2));a.setAttribute('fill','none');a.setAttribute('stroke','#FFD66B');a.setAttribute('stroke-width',1.9);a.setAttribute('stroke-linecap','round');a.style.opacity=0;a.style.transformBox='fill-box';a.style.transformOrigin='0% 100%';bw.appendChild(a);
-    [1450,1690].forEach(t0=>A(a,[{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)',offset:.35},{opacity:0,transform:'scale(1.25)'}],{duration:520,delay:t0+k*70,easing:'ease-out',fill:'none'}))});
-  bw.style.transformOrigin='80px 10px';
-  A($('iBar'),[{rotate:'0deg'},{rotate:'-9deg'},{rotate:'7deg'},{rotate:'-5deg'},{rotate:'3deg'},{rotate:'0deg'}],{duration:520,delay:1450,composite:'add'});
-  setTimeout(()=>{if(!done&&!rung&&fcBell()){rung=true;const sk=ov.querySelector('.iskip');if(sk)sk.textContent='Tap to skip'}},1450);
-  {const sk=ov.querySelector('.iskip');if(sk)sk.textContent=bellOn()?'Tap to ring the bell':'Tap to skip';A(sk,[{opacity:0},{opacity:1}],{duration:400,delay:500})}
-  timer=setTimeout(close,2900);
+  [0,1,2].forEach(k=>{const p=document.createElementNS(NSI,'path');const r=4.5+k*4.2;p.setAttribute('d','M'+(88+r*.15)+' '+(9-r)+' A'+r+' '+r+' 0 0 1 '+(88+r)+' '+(9+r*.2));p.setAttribute('fill','none');p.setAttribute('stroke','#FFD66B');p.setAttribute('stroke-width',1.9);p.setAttribute('stroke-linecap','round');p.style.opacity=0;p.style.transformBox='fill-box';p.style.transformOrigin='0% 100%';bw.appendChild(p)});
+  if(!full||reduce){
+    ov.classList.add('stopped');ov.querySelector('.iskip').style.opacity=0;
+    [lamp,bar].forEach(e=>e.style.opacity=1);frame.style.strokeDashoffset=0;frame.style.opacity=1;
+    timer=setTimeout(close,reduce?2200:700);return}
+  ov.classList.add('spinning');
+  [$('iW1'),$('iW2')].forEach((w,i)=>A(w,[{opacity:0,transform:'scale(.85) rotate(0deg)'},{opacity:1,transform:'scale(1) rotate(160deg)',offset:.2},{opacity:1,transform:'scale(1) rotate(900deg)'}],{duration:1500,delay:i*60,easing:'cubic-bezier(.15,.55,.25,1)'}));
+  setTimeout(()=>{if(!done){ov.classList.remove('spinning');ov.classList.add('stopped')}},1450);
+  A(frame,[{strokeDashoffset:1,opacity:0},{strokeDashoffset:1,opacity:1,offset:.001},{strokeDashoffset:0,opacity:1}],{duration:520,delay:280,easing:'cubic-bezier(.6,0,.2,1)'});
+  A(bar,[{opacity:0,transform:'translateY(-2px)'},{opacity:1,transform:'none'}],{duration:220,delay:720,easing:'ease-out'});
+  if(night){
+    A(lamp,[{opacity:0},{opacity:1,offset:.3},{opacity:.7,offset:.45},{opacity:1}],{duration:260,delay:950,easing:'linear'});
+    A($('iBeam'),[{opacity:0},{opacity:1}],{duration:600,delay:1000,easing:'cubic-bezier(.2,.7,.3,1)'});
+    A($('iGlow'),[{opacity:0},{opacity:1}],{duration:700,delay:1050,easing:'ease-out'});
+  }else{A(lamp,[{opacity:0},{opacity:1}],{duration:220,delay:720,easing:'ease-out'});[$('iBeam'),$('iGlow')].forEach(e=>e.style.opacity=0)}
+  A(wm.querySelector('.a'),[{opacity:0,filter:'blur(8px)',transform:'translateY(6px)'},{opacity:1,filter:'blur(0)',transform:'none'}],{duration:520,delay:1050,easing:'cubic-bezier(.2,.7,.3,1)'});
+  A(wm.querySelector('.c'),[{opacity:0,transform:'translateX(-14px) skewX(-11deg)'},{opacity:1,transform:'translateX(0) skewX(-11deg)'}],{duration:480,delay:1250,easing:'cubic-bezier(.2,.8,.3,1)'});
+  A($('iTag'),[{opacity:0,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:420,delay:1500,easing:'ease-out'});
+  bw.querySelectorAll('path').forEach((p,k)=>[1300,1540].forEach(tt=>A(p,[{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)',offset:.35},{opacity:0,transform:'scale(1.25)'}],{duration:520,delay:tt+k*70,easing:'ease-out',fill:'none'})));
+  A(bar,[{rotate:'0deg'},{rotate:'-9deg'},{rotate:'7deg'},{rotate:'-5deg'},{rotate:'3deg'},{rotate:'0deg'}],{duration:520,delay:1300,composite:'add'});
+  setTimeout(()=>{if(!done&&!rung&&fcBell()){rung=true;const sk=ov.querySelector('.iskip');if(sk)sk.textContent='Tap to skip'}},1300);
+  {const sk=ov.querySelector('.iskip');sk.style.opacity='';if(sk)sk.textContent=bellOn()?'Tap to ring the bell':'Tap to skip';A(sk,[{opacity:0},{opacity:1}],{duration:400,delay:500})}
+  timer=setTimeout(close,2350);
 }
 
 /* ---------- Tabs ---------- */
@@ -2235,7 +2231,7 @@ $('infoBtn').addEventListener('click',()=>{
   '<div><h3 style="font-size:16px">How it works</h3><ul class="dots" style="margin-top:6px">'+(ai?'<li>The AI only classifies. It picks the most likely fault from a fixed list of 26.</li>':'<li>A guided check matches the part you tap and the words you use to a fixed list of 26 common faults.</li>')+'<li>Prices, safety ratings, DIY steps and Dutch notes come from our own tables. Labour prices come from NS Fiets &amp; Service and Radar, checked 2 Oct 2026.</li><li>It can be wrong. It cannot see hidden damage. If brakes, steering or the frame feel wrong, do not ride and ask a mechanic.</li></ul></div>'+
   '<div><h3 style="font-size:16px">Your data</h3><p class="hint" style="margin-top:4px">'+(S.local?'No account, no tracking. Your garage is saved only on this device.':'When AI is on, the text and photo you submit go to Claude through your own account, only when you tap Check. The Garage stores bikes and checks privately under your account.')+'</p></div>'+
   '<div class="btns" style="gap:8px;flex-wrap:wrap"><a class="btn small" href="privacy.html">Privacy policy</a><a class="btn small" href="terms.html">Terms and disclaimer</a>'+(window.FC_FEEDBACK?'<a class="btn small" href="mailto:'+window.FC_FEEDBACK+'?subject=FietsCheck%20feedback">Send feedback</a>':'')+'</div>'+
-  '<p class="fine">Version 1.28 beta · Made by Muhammad Zeeshan · © 2026</p>'+
+  '<p class="fine">Version 1.29 beta · Made by Muhammad Zeeshan · © 2026</p>'+
   '<button class="btn" id="replay" type="button">Replay intro</button></div>';
   openSheet(html,sh=>{sh.querySelector('#shClose').onclick=closeSheet;sh.querySelector('#replay').onclick=()=>{closeSheet();setTimeout(()=>playIntro(true),300)}});
 });
@@ -3039,4 +3035,70 @@ if(tseg)tseg.addEventListener('click',e=>{const b=e.target.closest('button');if(
 function settle(){r.classList.remove('lights-settled');clearTimeout(t);t=setTimeout(function(){r.classList.add('lights-settled')},6000)}
 settle();if(ov)new MutationObserver(function(){if(ov.hidden)settle()}).observe(ov,{attributes:true,attributeFilter:['hidden']});
 document.addEventListener('visibilitychange',function(){if(!document.hidden)settle()})})();</script>
+<style id="fcKeys">
+/* ===== New intro (v1.29): night and day versions, logo docks into the header ===== */
+.intro{background:transparent!important;color:#F2F5F8;--iw:#F2F5F8}
+.intro .ibg{position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 70% at 50% 42%,#18212B 0%,#0D1217 55%,#06080B 100%)}
+.intro.day{color:#12171D;--iw:#12171D}
+.intro.day .ibg{background:radial-gradient(120% 70% at 50% 42%,#FFFFFF 0%,#F2F5F8 55%,#E2E7EC 100%)}
+.intro svg{width:min(60vw,236px)!important;height:auto;overflow:visible;position:relative;z-index:2}
+.intro .iwh{fill:none;stroke:var(--iw);stroke-width:7}
+.intro .ispk{stroke:var(--iw);stroke-width:1.1;stroke-linecap:round;opacity:0;transition:opacity .4s}
+.intro.spinning .ispk{opacity:.22;filter:url(#iMblur)}
+.intro .iwm{font-family:var(--f-head);font-weight:780!important;font-stretch:104%;font-size:44px!important;letter-spacing:-.01em!important;overflow:visible!important;color:#F2F5F8}
+.intro.day .iwm{color:#12171D}
+.intro .iwm .a,.intro .iwm .c{display:inline-block}
+.intro .iwm .c{color:#FF7A3D;transform:skewX(-11deg)}
+.intro.day .iwm .c{color:#E8590C}
+.intro .itag{color:#9AA7B6}
+.intro.day .itag{color:#566170}
+.intro .iskip{border:0!important;border-radius:10px!important;font-weight:550!important;font-size:14px!important;padding:11px 18px!important;color:#FFF3E4!important;
+  background:linear-gradient(180deg,#25303B,#1D262F)!important;text-shadow:0 0 5px rgba(255,190,130,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06),inset 0 0 0 1px rgba(255,255,255,.04),0 2px 0 #030507,0 3px 2px rgba(0,0,0,.4)}
+.intro.day .iskip{color:#12171D!important;text-shadow:none;background:linear-gradient(180deg,#fff,#FAFBFC)!important;box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px #DCE2E8,0 2px 0 #C3CBD4,0 3px 2px rgba(0,0,0,.14)}
+
+/* ===== Real keys: raised, sink when pressed, selected choices stay pushed in ===== */
+:root{--k-o-edge:#C24A12;--k-s-face:#FFFFFF;--k-s-edge:#C3CBD4;--k-s-line:#DCE2E8;--k-hi:rgba(255,255,255,.9);--k-s-ink:var(--ink);--k-glow:none;--k-glow-on:none;--k-drop:rgba(0,0,0,.14)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--k-o-edge:#B04410;--k-s-face:#222C36;--k-s-edge:#030507;--k-s-line:#2A3440;--k-hi:rgba(255,255,255,.06);--k-s-ink:#FFF3E4;--k-glow:0 0 5px rgba(255,190,130,.22);--k-glow-on:0 0 6px rgba(255,190,130,.42);--k-drop:rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--k-o-edge:#B04410;--k-s-face:#222C36;--k-s-edge:#030507;--k-s-line:#2A3440;--k-hi:rgba(255,255,255,.06);--k-s-ink:#FFF3E4;--k-glow:0 0 5px rgba(255,190,130,.22);--k-glow-on:0 0 6px rgba(255,190,130,.42);--k-drop:rgba(0,0,0,.4)}
+
+.btn,.seg button,.bachips button,.mini{transition:transform .22s cubic-bezier(.3,.7,.4,1),box-shadow .22s cubic-bezier(.3,.7,.4,1),filter .15s,background-color .12s,color .12s!important;-webkit-tap-highlight-color:transparent}
+.btn:active,.seg button:active,.bachips button:active{transition-duration:.04s!important}
+
+/* main button */
+.btn.primary,.btn.primary:hover{border:0!important;color:var(--on-signal)!important;border-radius:11px;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--signal) 92%,#fff) 0%,var(--signal) 55%,color-mix(in srgb,var(--signal) 96%,#000) 100%)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 0 0 1px rgba(0,0,0,.08),0 3px 0 var(--k-o-edge),0 6px 14px -8px rgba(255,107,44,.7)!important;margin-bottom:3px}
+.btn.primary:active{transform:translateY(2px)!important;box-shadow:inset 0 1px 2px rgba(0,0,0,.22),inset 0 0 0 1px rgba(0,0,0,.1),0 1px 0 var(--k-o-edge)!important}
+
+/* secondary buttons */
+.btn:not(.primary):not(.dark){border:0!important;border-radius:10px;color:var(--k-s-ink)!important;text-shadow:var(--k-glow);
+  background:linear-gradient(180deg,color-mix(in srgb,var(--k-s-face) 96%,#fff),var(--k-s-face))!important;
+  box-shadow:inset 0 1px 0 var(--k-hi),inset 0 0 0 1px var(--k-s-line),0 2px 0 var(--k-s-edge),0 3px 2px var(--k-drop)!important;margin-bottom:2px}
+.btn:not(.primary):not(.dark):active{transform:translateY(2px)!important;text-shadow:var(--k-glow-on);box-shadow:inset 0 1px 2px rgba(0,0,0,.2),inset 0 0 0 1px var(--k-s-line)!important}
+.btn.dark{border:0!important;border-radius:10px;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 2px 0 #000,0 3px 2px rgba(0,0,0,.35)!important;margin-bottom:2px}
+.btn.dark:active{transform:translateY(2px)!important;box-shadow:inset 0 1px 2px rgba(0,0,0,.4)!important}
+.btn[disabled],.btn:disabled{transform:translateY(2px)!important;box-shadow:none!important;opacity:.55;text-shadow:none!important}
+
+/* choice buttons: raised, the selected one stays pushed in */
+.seg button,.bachips button{border:0!important;border-radius:10px!important;color:var(--k-s-ink)!important;text-shadow:var(--k-glow);
+  background:linear-gradient(180deg,color-mix(in srgb,var(--k-s-face) 96%,#fff),var(--k-s-face))!important;
+  box-shadow:inset 0 1px 0 var(--k-hi),inset 0 0 0 1px var(--k-s-line),0 2px 0 var(--k-s-edge),0 3px 2px var(--k-drop)!important;margin-bottom:2px}
+.seg button:active,.bachips button:active{transform:translateY(2px)!important;text-shadow:var(--k-glow-on);box-shadow:inset 0 1px 2px rgba(0,0,0,.2),inset 0 0 0 1px var(--k-s-line)!important}
+.seg button[aria-pressed="true"]{background:var(--signal)!important;color:var(--on-signal)!important;text-shadow:none;transform:translateY(2px)!important;
+  box-shadow:inset 0 1px 3px rgba(0,0,0,.3),inset 0 0 0 1px rgba(0,0,0,.1)!important}
+
+/* joined switches (City bike / E-bike, Photo / 360°): a raised rocker, the chosen side pressed in */
+.mini{border:0!important;border-radius:10px!important;background:linear-gradient(180deg,color-mix(in srgb,var(--k-s-face) 96%,#fff),var(--k-s-face))!important;
+  box-shadow:inset 0 1px 0 var(--k-hi),inset 0 0 0 1px var(--k-s-line),0 2px 0 var(--k-s-edge),0 3px 2px var(--k-drop)!important;margin-bottom:2px}
+.mini button{color:var(--k-s-ink)!important;text-shadow:var(--k-glow);transition:background-color .12s,box-shadow .12s}
+.mini button[aria-pressed=true]{background:var(--signal)!important;color:var(--on-signal)!important;text-shadow:none;box-shadow:inset 0 1px 3px rgba(0,0,0,.3)}
+.mini button:active{box-shadow:inset 0 1px 3px rgba(0,0,0,.22)}
+
+@media (prefers-reduced-motion:reduce){.btn,.seg button,.bachips button{transition:none!important}.btn:active,.seg button:active,.bachips button:active,.seg button[aria-pressed="true"]{transform:none!important}}
+</style>
+<script>
+/* a tiny tap you can feel on Android when a key goes down */
+document.addEventListener('pointerdown',function(e){var k=e.target.closest&&e.target.closest('.btn:not([disabled]),.seg button,.bachips button,.mini button');if(!k||!navigator.vibrate)return;try{navigator.vibrate(k.classList.contains('primary')?12:7)}catch(_){}},{passive:true});
+</script>
 </body></html>
