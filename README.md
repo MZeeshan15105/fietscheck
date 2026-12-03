@@ -4,7 +4,7 @@
 
 FietsCheck is a free web app for cyclists in Groningen. Tap the part of your bike that feels wrong and it shows the likely fault, whether it is safe to ride, a typical Dutch repair price, and a short note in Dutch to show the mechanic.
 
-**Live app:** https://mzeeshan15105.github.io/fietscheck/
+**Live app:** https://fietscheck.netlify.app/
 
 - Works on any phone or laptop, and can be installed to the home screen (PWA).
 - Works offline after the first visit.
