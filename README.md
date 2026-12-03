@@ -1,7 +1,7 @@
 # FietsCheck for Android
 
 A small Android app that opens the live FietsCheck web app
-(https://mzeeshan15105.github.io/fietscheck/). Updates on the website show up
+(https://fietscheck.netlify.app/). Updates on the website show up
 in the app automatically, with no new APK needed.
 
 It adds: back button support, camera and gallery for the photo upload,
