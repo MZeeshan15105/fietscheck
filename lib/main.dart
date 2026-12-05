@@ -7,8 +7,8 @@ import 'package:webview_flutter_android/webview_flutter_android.dart';
 
 /// The Android app shows the live FietsCheck web app.
 /// Every update that goes live on the website appears here automatically.
-const String kHome = 'https://fietscheck.netlify.app/';
-const String kHost = 'fietscheck.netlify.app';
+const String kHome = 'https://fietscheck.pages.dev/';
+const String kHost = 'fietscheck.pages.dev';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
